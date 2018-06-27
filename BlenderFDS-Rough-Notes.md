@@ -9,3 +9,9 @@ In Blender a SURF is a Blender Material.  To remove a material from the dropdown
 ### Setting material type of specific mesh faces
 
 [Ref](https://blender.stackexchange.com/questions/516/add-different-materials-to-different-parts-of-a-mesh)
+
+### Preserving face materials when merging objects
+
+When doing a boolean union between two objects make sure both objects have the same list of available materials so that faces of the new mesh have the origin materials retained.
+
+[Ref](https://blender.stackexchange.com/questions/18337/how-can-i-preserve-both-materials-from-two-meshes-that-undergo-boolean-union)
