@@ -17,3 +17,7 @@ To remove a material from the dropdown list, first remove it from all objects.  
 When doing a boolean union between two objects make sure both objects have the same list of available materials so that faces of the new mesh have the origin materials retained.
 
 [Ref](https://blender.stackexchange.com/questions/18337/how-can-i-preserve-both-materials-from-two-meshes-that-undergo-boolean-union)
+
+### Using English units
+
+The current version of BlenderFDS has a simplified the Blender interface.  In order to see the Units panel in the Properties Editor you need to go back to the normal Blender interface.  Open `File > User Preferences ...`, go to the `Add-Ons` tab and expand `BlenderFDS`.  Uncheck the "Simplify Blender User Interface" option.  Then you probably want to `Save User Settings`.
