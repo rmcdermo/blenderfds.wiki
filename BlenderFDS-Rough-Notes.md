@@ -27,3 +27,9 @@ To set the units to English (Imperial) go to the Scene Properties Editor.  Expan
 ### Bug: Export fds case gives nonsensical error message when the only problem is not specifying a SURF for the GEOM
 
 Would be nice if we could give a sensible error trap for this case.
+
+### Removing duplicate geometry
+
+When you go to export the FDS GEOM you may get an error such as "self intersection".  This usually happens when you have duplicate edges (and hence vertices) in your mesh.  This following link seems to work well to fix this problem.
+
+[Ref](https://blender.stackexchange.com/questions/39320/how-to-notice-duplicate-geometry)
