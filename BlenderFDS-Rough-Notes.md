@@ -23,3 +23,7 @@ When doing a boolean union between two objects make sure both objects have the s
 The current version of BlenderFDS has a simplified the Blender interface.  In order to see the Units panel in the Properties Editor you need to go back to the normal Blender interface.  Open `File > User Preferences ...`, go to the `Add-Ons` tab and expand `BlenderFDS`.  Uncheck the `Simplify Blender User Interface` option.  Then you probably want to `Save User Settings`.
 
 To set the units to English (Imperial) go to the Scene Properties Editor.  Expand the `Units` dialog and set to `Imperial`.  IMPORTANT: Make sure the `Unit Scale` remains 1.000.  If not, BlenderFDS will not correctly convert to meters for the FDS input file.
+
+### Bug: Export fds case gives nonsensical error message when the only problem is not specifying a SURF for the GEOM
+
+Would be nice if we could give a sensible error trap for this case.
