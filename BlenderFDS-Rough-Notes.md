@@ -1,5 +1,9 @@
 These are notes on getting started with BlenderFDS.
 
+### Getting Started Tutorials
+
+[Ref 1](https://www.raywenderlich.com/49955/blender-tutorial-for-beginners-how-to-make-a-mushroom)
+
 ### SURF is a Blender Material
 
 ### Deleting a material
