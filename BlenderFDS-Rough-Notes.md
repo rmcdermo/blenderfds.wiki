@@ -43,3 +43,9 @@ When you go to export the GEOM you may get an error such as "self intersection".
 Loops cuts turn out to be a useful feature to use.  Open the "+" panel on the left, in the Tools tab goto Add: Loop Cut and Slide.  Use your cursor to place the cut and set orientation.  Hit Enter. You can then increase the number of cuts using the left panel.  There are also hot keys such as Ctrl + R.
 
 [Ref](https://www.oreilly.com/library/view/learning-blender-a/9780133886283/ch06lev2sec21.html)
+
+### Number of Primitive Segments
+
+You will want to think about how many faces get created when you introduce a new mesh object in Blender.  For example, you have to the opportunity to control the number or sides a cylinder has when it is created.  Later you will not be able to change this, and small features can lead to a lot of triangles getting exported to FDS that are not doing anything to improve your geometry.
+
+[Ref](https://www.blender.org/forum/viewtopic.php?t=26570)
