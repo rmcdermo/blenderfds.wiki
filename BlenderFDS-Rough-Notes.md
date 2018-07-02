@@ -37,3 +37,9 @@ Would be nice if we could give a sensible error trap for this case.
 When you go to export the GEOM you may get an error such as "self intersection".  This usually happens when you have duplicate edges (and hence vertices) in your mesh.  This following link seems to work well to fix this problem.
 
 [Ref](https://blender.stackexchange.com/questions/39320/how-to-notice-duplicate-geometry)
+
+### Adding Loop Cuts
+
+Loops cuts turn out to be a useful feature to use.  Open the "+" panel on the left, in the Tools tab goto Add: Loop Cut and Slide.  Use your cursor to place the cut and set orientation.  Hit Enter. You can then increase the number of cuts using the left panel.  There are also hot keys such as Ctrl + R.
+
+[Ref](https://www.oreilly.com/library/view/learning-blender-a/9780133886283/ch06lev2sec21.html)
