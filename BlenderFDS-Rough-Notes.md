@@ -1,5 +1,9 @@
 These are notes on getting started with BlenderFDS.
 
+### Official Documentation
+
+[Blender Reference Manual](https://docs.blender.org/manual/en/dev/index.html)
+
 ### Getting Started Tutorials
 
 [Ref 1](https://www.raywenderlich.com/49955/blender-tutorial-for-beginners-how-to-make-a-mushroom)
