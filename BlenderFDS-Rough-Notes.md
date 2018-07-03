@@ -49,3 +49,9 @@ Loops cuts turn out to be a useful feature to use.  Open the "+" panel on the le
 You will want to think about how many faces get created when you introduce a new mesh object in Blender.  For example, you have to the opportunity to control the number or sides a cylinder has when it is created.  Later you will not be able to change this, and small features can lead to a lot of triangles getting exported to FDS that are not doing anything to improve your geometry.
 
 [Ref](https://www.blender.org/forum/viewtopic.php?t=26570)
+
+### Flip Object (Mirror Image)
+
+Ctrl + M in object mode.
+
+[Ref](https://blender.stackexchange.com/questions/14634/is-there-a-way-to-mirror-an-object-without-using-the-mirror-modifer)
