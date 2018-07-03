@@ -59,3 +59,10 @@ You will want to think about how many faces get created when you introduce a new
 Ctrl + M in object mode.
 
 [Ref](https://blender.stackexchange.com/questions/14634/is-there-a-way-to-mirror-an-object-without-using-the-mirror-modifer)
+
+### Converting Surface to Mesh Object
+
+If you create nurbs surface, before you can do anything else with it you will probably need to turn it into a mesh object.  In Object Mode, select the surface and then goto Mesh > Convert to (Ctrl + C).
+
+[Ref](https://blenderartists.org/t/surface-mesh/429474)
+
