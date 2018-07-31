@@ -66,3 +66,7 @@ If you create nurbs surface, before you can do anything else with it you will pr
 
 [Ref](https://blenderartists.org/t/surface-mesh/429474)
 
+### Common self-intersection problem
+
+I ran into this when making a large sheet.  I started from a simple box, so I knew the geometry was closed.  I made a thin sheet, about 1/4 inch thick and somewhere between 5.3 ft and 5.4 ft wide I started to get a self-intersection error, which was preventing me from getting output from BlenderFDS.  The problem turned out to be related to the very skinny triangles that I was implicitly creating along the length of the sheet (it was a corrugated plate, I had used about 100 loop cuts in the other direction for the corrugations).  The fix was to add a few loop cuts in the perpendicular direction to make the triangles more reasonable.
+
