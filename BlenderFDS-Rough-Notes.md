@@ -70,3 +70,6 @@ If you create nurbs surface, before you can do anything else with it you will pr
 
 I ran into this when making a large sheet.  I started from a simple box, so I knew the geometry was closed.  I made a thin sheet, about 1/4 inch thick and somewhere between 5.3 ft and 5.4 ft wide I started to get a self-intersection error, which was preventing me from getting output from BlenderFDS.  The problem turned out to be related to the very skinny triangles that I was implicitly creating along the length of the sheet (it was a corrugated plate, I had used about 100 loop cuts in the other direction for the corrugations).  The fix was to add a few loop cuts in the perpendicular direction to make the triangles more reasonable.
 
+### Tricks for cylinders
+
+When adding a Mesh > Cylinder object, do yourself a favor and right at the beginning do the following: (1) set the number of sides to something minimal and (2) set the Cap Fill Type to "Triangle Fan".  This makes the triangles at the end caps much nicer than the "Ngon" version.
