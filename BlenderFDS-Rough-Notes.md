@@ -73,3 +73,7 @@ I ran into this when making a large sheet.  I started from a simple box, so I kn
 ### Tricks for cylinders
 
 When adding a Mesh > Cylinder object, do yourself a favor and right at the beginning do the following: (1) set the number of sides to something minimal and (2) set the Cap Fill Type to "Triangle Fan".  This makes the triangles at the end caps much nicer than the "Ngon" version.
+
+### Handy selection trick
+
+In Edit Mode, do Select > Select Similar > Co-planar.  This allowed me to select all the fuel ports in an otherwise round pipe (there were 100s) all one stroke.
