@@ -77,3 +77,9 @@ When adding a Mesh > Cylinder object, do yourself a favor and right at the begin
 ### Handy selection trick
 
 In Edit Mode, do Select > Select Similar > Co-planar.  This allowed me to select all the fuel ports in an otherwise round pipe (there were 100s) all one stroke.
+
+### Separate into multiple mesh objects
+
+When working with the CERN facility case we were handed a single .stl file for the whole facility.  It turns out this facility had 300+ objects.  A handy trick to separate these objects so that can be exported independently to different FDS GEOM lines is the following: In Edit Mode, do P > By Loose. (Thanks to Nikolas Kilian for this tip.)
+
+[Ref](https://blender.stackexchange.com/questions/8733/seperate-by-loose-parts)
