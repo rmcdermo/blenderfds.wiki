@@ -83,3 +83,9 @@ In Edit Mode, do Select > Select Similar > Co-planar.  This allowed me to select
 When working with the CERN facility case we were handed a single .stl file for the whole facility.  It turns out this facility had 300+ objects.  A handy trick to separate these objects so that can be exported independently to different FDS GEOM lines is the following: In Edit Mode, do P > By Loose. (Thanks to Nikolas Kilian for this tip.)
 
 [Ref](https://blender.stackexchange.com/questions/8733/seperate-by-loose-parts)
+
+### Merging objects into a new manifold object
+
+If you have two objects that need to be merged into a single manifold object, go to Modifiers > Boolean > Union.  Then I sometimes need to check Properties > 3D Printing (left panel).
+
+[Ref](https://www.youtube.com/watch?v=4-aQHMIYapI)
