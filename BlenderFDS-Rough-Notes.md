@@ -8,6 +8,8 @@ These are notes on getting started with BlenderFDS.
 
 [Ref 1](https://www.raywenderlich.com/49955/blender-tutorial-for-beginners-how-to-make-a-mushroom)
 
+### With Blender 2.8, make sure to import the DXF format reader in `Edit >> Preferences >> Addons`.
+
 ### SURF is a Blender Material
 
 ### Multiple materials in Blender 2.8
