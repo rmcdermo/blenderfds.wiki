@@ -10,6 +10,10 @@ These are notes on getting started with BlenderFDS.
 
 ### SURF is a Blender Material
 
+### Multiple materials in Blender 2.8
+
+This has me vexed for several hours.  Maybe I just somehow knew how to do with with 2.7, but in 2.8 it was not obvious to me that you have first click the "+" to generate an additional slot for the the material, then select the faces and assign.  So, think in terms of: 1. how many materials will this object need---add that many slots for that object; 2. next, make sure you have all the materials defined (or do this first, in BlenderFDS, many are predefined); 3. Assign the materials.
+
 ### Deleting a material
 
 To remove a material from the dropdown list, first remove it from all objects.  It will then have a 0 next to it (the number tells you how many objects us it, F is for stored materials).  Save the `.blend` file and re-open it.  The material will be gone.
