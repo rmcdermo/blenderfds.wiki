@@ -56,6 +56,12 @@ Loops cuts turn out to be a useful feature to use.  Open the "+" panel on the le
 
 [Ref](https://www.oreilly.com/library/view/learning-blender-a/9780133886283/ch06lev2sec21.html)
 
+### Extruding Surfaces
+
+I often run into a situation where I have a surface that I need to subdivide and extrude.  This tutorial explains how to do that.
+
+[Ref](https://www.youtube.com/watch?v=DSwTexnPDa0)
+
 ### Number of Primitive Segments
 
 You will want to think about how many faces get created when you introduce a new mesh object in Blender.  For example, you have to the opportunity to control the number or sides a cylinder has when it is created.  Later you will not be able to change this, and small features can lead to a lot of triangles getting exported to FDS that are not doing anything to improve your geometry.
