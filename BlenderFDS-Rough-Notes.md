@@ -8,6 +8,10 @@ These are notes on getting started with BlenderFDS.
 
 [Ref 1](https://www.raywenderlich.com/49955/blender-tutorial-for-beginners-how-to-make-a-mushroom)
 
+### 3D Print Blender 2.92
+
+I often run into a problem when trying to export the GEOM lines, with "Bad geometry" errors.  Suggest adding the 3D Print toolkit in Edit >> Preferences; search on "mesh".  With this toolkit you can "make manifold" and "clean up" to remove duplicate edges and vertices.
+
 ### Add DXF reader
 
 With Blender 2.8, make sure to import the DXF format reader in `Edit >> Preferences >> Addons`.
