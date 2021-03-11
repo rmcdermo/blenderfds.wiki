@@ -12,7 +12,7 @@ These are notes on getting started with BlenderFDS.  At this point there is no o
 
 I usually build objects up through boolean operations of Mesh objects.  Then when I go to Edit mode I find that the original Mesh object still exists.  Luckily, in 2.92 I found this handy trick: `Object >> Apply >> Visual Geometry to Mesh`.
 
-### 3D Print Blender 2.92
+### Geometry Cleanup with 3D Print Blender 2.92
 
 I often run into a problem when trying to export the GEOM lines, with "Bad geometry" errors.  Suggest adding the 3D Print toolkit in Edit >> Preferences; search on "mesh".  With this toolkit you can "make manifold" and "clean up" to remove duplicate edges and vertices.
 
