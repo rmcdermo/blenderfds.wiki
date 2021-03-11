@@ -1,4 +1,4 @@
-These are notes on getting started with BlenderFDS.
+These are notes on getting started with BlenderFDS.  At this point there is no organization to the notes.  I am just putting things down as I encounter problems and come up with solution.
 
 ### Official Documentation
 
