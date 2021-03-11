@@ -16,6 +16,8 @@ I usually build objects up through boolean operations of Mesh objects.  Then whe
 
 I often run into a problem when trying to export the GEOM lines, with "Bad geometry" errors.  Suggest adding the 3D Print toolkit in Edit >> Preferences; search on "mesh".  With this toolkit you can "make manifold" and "clean up" to remove duplicate edges and vertices.
 
+The cleanup operations are usually done in Edit mode.  It seems that you need to switch to Object mode in order to view the `FDS Code`.
+
 ### Add DXF reader
 
 With Blender 2.8, make sure to import the DXF format reader in `Edit >> Preferences >> Addons`.
