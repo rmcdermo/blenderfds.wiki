@@ -68,7 +68,7 @@ Loops cuts turn out to be a useful feature to use.  Open the "+" panel on the le
 
 ### Extruding Surfaces
 
-I often run into a situation where I have a surface that I need to subdivide and extrude.  This tutorial explains how to do that.
+I often run into a situation where I have a surface that I need to subdivide and extrude.  This tutorial explains how to do that.  In Edit Mode do: `Mesh >> Extrude >> ...`.
 
 [Ref](https://www.youtube.com/watch?v=DSwTexnPDa0)
 
